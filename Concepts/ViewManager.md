@@ -1,3 +1,3 @@
 # Rol View Manager
 
-![img/viewManager.png](img/viewManager.png "ViewManager class diagram")
+![viewManager](https://raw.githubusercontent.com/wiki/GisOsTeam/rol/Concepts/img/viewManager.png "ViewManager class diagram")
